@@ -1,0 +1,7 @@
+# PHP Blog Application .gitignore
+
+# Ignore compiled PHP files
+/vendor/
+
+# Ignore environment files
+/.env
